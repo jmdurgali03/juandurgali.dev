@@ -2,11 +2,11 @@
   "es": {
     "nav": {
       "brand": "Juan Durgali",
-      "home": "Home",
-      "about": "About Me",
-      "resume": "Resume",
-      "projects": "Projects",
-      "contact": "Contact Me",
+      "home": "Inicio",
+      "about": "Sobre mí",
+      "resume": "Experiencia",
+      "projects": "Proyectos",
+      "contact": "Contacto",
       "resumeBtn": "Obtener CV",
       "language": "Idioma",
       "openMenu": "Abrir menú",
@@ -17,15 +17,15 @@
       "name": "Juan Martin Durgali",
       "rolePrefix": "Transformo ideas en",
       "solutions": [
-        "Full Stack Developer 💻",
-        "Software Engineer 💡",
-        "Entusiasta del código limpio 🧹",
-        "Solucionador de problemas 🎯",
-        "Desarrollador de software centrado en el usuario 👥"
+        "Desarrollo Full Stack",
+        "Automatización con IA",
+        "Productos centrados en las personas"
       ],
-      "description": "Desarrollador Full Stack apasionado por construir aplicaciones web de alto rendimiento, código elegante y experiencias de usuario excepcionales.",
+      "description": "Desarrollo aplicaciones web y automatizaciones con IA para resolver problemas concretos.",
       "contactBtn": "Contáctame",
-      "resumeBtn": "Descargar CV"
+      "resumeBtn": "Descargar CV",
+      "projectsBtn": "Ver proyectos",
+      "context": "React, Next.js y TypeScript · Desarrollador en Kaizen · Último año de Ingeniería Informática."
     },
     "about": {
       "title": "Sobre Mí",
@@ -83,15 +83,15 @@
       "name": "Juan Martin Durgali",
       "rolePrefix": "I transform ideas into",
       "solutions": [
-        "Full Stack Developer 💻",
-        "Software Engineer 💡",
-        "Clean Code Enthusiast 🧹",
-        "Problem Solver 🎯",
-        "User-Centric Software Developer 👥"
+        "Full Stack Development",
+        "AI-powered Automation",
+        "People-centered Products"
       ],
-      "description": "Full Stack Developer passionate about building high-performance web applications, elegant code, and exceptional user experiences.",
+      "description": "I build web applications and AI-powered automations to solve real problems.",
       "contactBtn": "Contact Me",
-      "resumeBtn": "Get Resume"
+      "resumeBtn": "Get Resume",
+      "projectsBtn": "Explore projects",
+      "context": "React, Next.js & TypeScript · Developer at Kaizen · Final-year Computer Engineering student."
     },
     "about": {
       "title": "About Me",

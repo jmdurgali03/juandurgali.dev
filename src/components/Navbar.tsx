@@ -6,7 +6,6 @@ import { Menu, X, FileText, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useResumeUrl } from "@/hooks/useResumeUrl";
 import type { Language } from "@/i18n/translations";
-import { localizedPath } from "@/i18n/routing";
 import { useRouter, usePathname } from "next/navigation";
 import Link from "next/link";
 
@@ -115,7 +114,7 @@ export default function Navbar() {
     setLanguage(lang);
     setLangDropdownOpen(false);
     setMobileMenuOpen(false);
-    router.push(localizedPath(lang, hash));
+    router.push(`${pathname.replace(/^\/(es|en)(?=\/|$)/, `/${lang}`)}${isHomePage ? hash : window.location.hash}`);
   };
 
   return (

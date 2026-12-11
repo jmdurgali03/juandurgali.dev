@@ -12,6 +12,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "src/components/demos/kit/**", // Vendored MIT kit; checked by TypeScript, not host hook conventions.
   ]),
 ]);
 

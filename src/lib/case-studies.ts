@@ -1,0 +1,58 @@
+export const caseStudies = {
+  portfolio: {
+    title: "Juan Durgali — Portfolio",
+    kind: "portfolio",
+    github: "https://github.com/jmdurgali03/juandurgali.dev",
+    es: {
+      category: "DISEÑO + INGENIERÍA WEB",
+      status: "Portfolio personal bilingüe",
+      role: "Diseño y desarrollo Full Stack",
+      lead: "Un portfolio que también es el producto: contenido, interacción y criterio técnico en una misma experiencia.",
+      problem: "Presentar experiencia, formación y proyectos sin convertir la visita en una lista de tecnologías. El sitio debe permitir entender qué construyo y profundizar en cómo lo hago, tanto en español como en inglés.",
+      contribution: "Diseño de la experiencia, desarrollo de componentes React, estructura de rutas por idioma, integración del formulario de contacto y presentación de proyectos y credenciales.",
+      decisions: ["Next.js y TypeScript: páginas con metadatos y rutas localizadas, junto con componentes interactivos donde aportan valor.", "Contenido separado de la presentación: los textos ES/EN y los proyectos se mantienen en datos estructurados.", "Movimiento con una función: guiar la atención y explicar el producto. Las escenas se cargan cerca del viewport, se reproducen una vez y respetan movimiento reducido."],
+      tradeoffs: ["Una demo animada explica una interacción, pero no reemplaza una captura fiel ni la evidencia del repositorio. Se identifica como ilustrativa.", "El protagonismo sigue siendo del portfolio. Mail Assistant ofrece un segundo caso técnico; la colección completa conserva el resto de los proyectos."],
+      evidence: "El repositorio permite revisar componentes, rutas, datos bilingües y validación del formulario. Los certificados conservan su PDF y enlace de verificación.",
+    },
+    en: {
+      category: "DESIGN + WEB ENGINEERING",
+      status: "Bilingual personal portfolio",
+      role: "Full Stack design and development",
+      lead: "A portfolio that is also the product: content, interaction and engineering judgment in one experience.",
+      problem: "Present experience, education and projects without reducing the visit to a technology list. Visitors should understand what I build and explore how I build it, in Spanish or English.",
+      contribution: "Experience design, React components, locale-based routes, contact form integration, and the presentation of projects and credentials.",
+      decisions: ["Next.js and TypeScript: pages with metadata and localized routes, with interactive components where they add value.", "Content separated from presentation: ES/EN copy and projects are maintained as structured data.", "Purposeful motion: guide attention and explain the product. Scenes load near the viewport, play once and respect reduced motion."],
+      tradeoffs: ["Animation explains an interaction but does not replace a faithful screenshot or repository evidence. It is explicitly illustrative.", "The portfolio remains the featured project. Mail Assistant adds a second technical case; the full collection keeps the remaining projects."],
+      evidence: "The repository exposes components, routes, bilingual data and contact validation. Certificates retain their PDF and verification link.",
+    },
+  },
+  "mail-assistant": {
+    title: "Mail Assistant",
+    kind: "mail",
+    github: "https://github.com/jmdurgali03/mail-assistant",
+    es: {
+      category: "AUTOMATIZACIÓN + INTELIGENCIA ARTIFICIAL",
+      status: "Proyecto open source",
+      role: "Desarrollo e integración",
+      lead: "Del correo pendiente a una acción comprensible: clasificar prioridades, preparar resúmenes y entregar avisos por Telegram.",
+      problem: "Una bandeja de entrada mezcla mensajes relevantes, comunicaciones informativas y ruido. El desafío no es resumir todo: es decidir qué requiere atención y entregar un aviso útil, sin duplicarlo.",
+      contribution: "Desarrollo del asistente en Python y SQLite e integración con Gmail, modelos de IA y OpenClaw para preparar y entregar notificaciones.",
+      decisions: ["Gmail de solo lectura: la clasificación no necesita modificar la bandeja de entrada.", "SQLite para estado y deduplicación: conservar la continuidad entre ejecuciones sin añadir un servicio de base de datos separado.", "Controles de identidad y entrega: una respuesta del modelo no basta por sí sola para autorizar una acción. La entrega se gestiona mediante una outbox."],
+      tradeoffs: ["La automatización depende de autorizaciones y disponibilidad de proveedores externos. Un flujo ilustrado no prueba que una cuenta concreta esté conectada.", "Ante una entrega ambigua, evitar un reenvío automático reduce duplicados, aunque pueda requerir revisión."],
+      evidence: "El repositorio incluye una demo sin credenciales y pruebas sintéticas. La escena usa un correo ficticio: no consulta Gmail, no ejecuta un modelo y no envía mensajes. El diagrama conserva el detalle de las integraciones.",
+    },
+    en: {
+      category: "AUTOMATION + ARTIFICIAL INTELLIGENCE",
+      status: "Open-source project",
+      role: "Development and integration",
+      lead: "From unread email to a clear next step: classify priorities, prepare summaries and deliver Telegram notifications.",
+      problem: "An inbox mixes important messages, information and noise. The challenge is not to summarize everything: it is to decide what deserves attention and deliver a useful notification without duplicates.",
+      contribution: "Development of the Python and SQLite assistant and integration with Gmail, AI models and OpenClaw to prepare and deliver notifications.",
+      decisions: ["Read-only Gmail access: classification does not need to modify the inbox.", "SQLite for state and deduplication: preserve continuity across runs without another database service.", "Identity and delivery checks: a model response alone does not authorize an action. Delivery is managed through an outbox."],
+      tradeoffs: ["Automation depends on authorization and external provider availability. An illustrated flow does not prove a particular account is connected.", "Avoiding automatic retries after ambiguous delivery reduces duplicates, but may require review."],
+      evidence: "The repository includes a credential-free demo and synthetic tests. The scene uses a fictional email: it does not access Gmail, run a model or send messages. The diagram retains integration details.",
+    },
+  },
+} as const;
+export type CaseSlug = keyof typeof caseStudies;
+export function isCaseSlug(slug: string): slug is CaseSlug { return Object.hasOwn(caseStudies, slug); }

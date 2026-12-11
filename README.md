@@ -50,3 +50,23 @@ La sección `#certificates` implementa la opción 2 aprobada: un carrusel horizo
 El PDF público de UTN tiene el DNI redactado de forma irreversible; no sustituirlo por el original sin anonimizar. La vista previa se genera desde esa copia redactada.
 
 Cada tarjeta muestra temática y emisor; el diálogo agrega título completo, fecha y horas. Se puede abrir con clic, toque, Enter o Espacio. El diálogo permite Escape, restaura el foco y enlaza el PDF y la verificación del emisor. La perspectiva responde exclusivamente al desplazamiento horizontal. Con movimiento reducido se desactivan perspectiva, atenuación y transiciones; la navegación es inmediata.
+
+## Presentación de proyectos
+
+La portada conserva el portfolio como proyecto destacado e incorpora demos ilustrativas de Portfolio y Mail Assistant. No acceden a cuentas ni envían mensajes.
+
+1. Abre `/es` o `/en` y pulsa **Ver proyectos / Explore projects**.
+2. Al entrar en pantalla, cada demo se reproduce una vez. **Detener** muestra el resultado estático y **Repetir** reinicia la escena. Con movimiento reducido se muestra el resultado sin animación.
+3. Pulsa **Explorar caso de estudio / Explore case study** para revisar el problema, aporte, decisiones, límites y evidencia del proyecto.
+4. Cambia el idioma desde la navegación: se conserva la ruta del caso de estudio.
+
+Rutas de casos: `/{es|en}/projects/portfolio` y `/{es|en}/projects/mail-assistant`. Contenido en `src/lib/case-studies.ts`, escenas en `src/components/demos/` y texto inicial en `data/main.json`. La arquitectura de Mail Assistant sigue accesible por separado.
+
+Se mantiene la identidad oscura/menta, foto, CV, formulario y galería de certificados. La implementación local no publica automáticamente el sitio.
+
+## Ramas y publicación
+
+- `developer`: integración de cambios y trabajo diario.
+- `tester`: versión candidata para pruebas. Abrí un pull request de `developer` a `tester` y ejecutá `pnpm check`.
+- `production`: versión estable. Promové de `tester` a `production` por pull request después de validar la candidata.
+- `main`: rama de compatibilidad con el despliegue existente. Mientras Vercel siga tomando `main` como rama de producción, promovela únicamente desde `production` mediante un pull request. Crear o actualizar las otras ramas no cambia ese ajuste.

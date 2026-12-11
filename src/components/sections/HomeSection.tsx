@@ -34,7 +34,8 @@ export default function HomeSection() {
             {t.home.name.split(" ").slice(0, -1).join(" ")}<br />
             <span>{t.home.name.split(" ").at(-1)}<span className="hero-period">.</span></span>
           </h1>
-          <div className="hero-role" aria-label={t.home.solutions[0]}>
+          <div className="hero-role">
+            <span className="sr-only">{t.home.solutions[0]}</span>
             <span className="status-dot" aria-hidden="true" />
             <AnimatePresence mode="wait" initial={false}>
               <motion.p key={solutionIndex} initial={{ y: 12, opacity: 0, filter: "blur(4px)" }} animate={{ y: 0, opacity: 1, filter: "blur(0px)" }} exit={{ y: -12, opacity: 0, filter: "blur(4px)" }} transition={{ duration: 0.25 }} aria-hidden="true">
@@ -43,8 +44,9 @@ export default function HomeSection() {
             </AnimatePresence>
           </div>
           <p className="hero-description">{t.home.description}</p>
+          <p className="hero-context">{t.home.context}</p>
           <div className="flex flex-wrap gap-3 mt-8">
-            <a href="#contact" className="action-button action-button--primary">{t.home.contactBtn}<ArrowUpRight size={18} /></a>
+            <a href="#projects" className="action-button action-button--primary">{t.home.projectsBtn}<ArrowUpRight size={18} /></a>
             <Link href={resumeUrl} target="_blank" rel="noopener noreferrer" className="action-button action-button--secondary"><FileText size={16} />{t.home.resumeBtn}</Link>
           </div>
         </div>

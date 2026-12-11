@@ -1,0 +1,86 @@
+.product-demo { margin: 0; border-top: 1px solid #ffffff1c; }
+.product-demo .demo-artwork { overflow: hidden; border-radius: 12px; }
+.product-demo .product-scene { overflow: hidden; background: #101713; }
+.product-demo .demo-window { position: absolute; top: 20px; left: 20px; width: calc(100% - 40px); min-height: 450px; box-shadow: none; }
+.product-demo .demo-portfolio-nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; border-bottom: 1px solid #ffffff12; font-size: 14px; }
+.product-demo .demo-portfolio-nav > div { display: flex; align-items: center; gap: 12px; }
+.product-demo .demo-portfolio-body { display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; padding: 30px 40px; }
+.product-demo .demo-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: .13em; color: #b7c9bd; }
+.product-demo .demo-display { font-size: 57px; font-weight: 600; line-height: 1.08; letter-spacing: -.055em; margin-top: 12px; }
+.product-demo .demo-display > span { color: #a4e8c4; }
+.product-demo .demo-intro > p { font-size: 12px; margin-top: 16px; color: #bdcac1; }
+.product-demo .demo-workspace-label { display: flex; justify-content: space-between; padding-bottom: 12px; font-size: 13px; }
+.product-demo .demo-project-preview { background: #111a15; border: 1px solid #ffffff14; border-radius: 8px; overflow: hidden; transform: translateY(5px); transition: transform .8s, border-color .8s; }
+.product-demo .demo-project-preview[data-active] { transform: translateY(0); border-color: #a4e8c466; }
+.product-demo .demo-code { display: flex; flex-direction: column; gap: 8px; padding: 24px; font-family: var(--font-mono), monospace; font-size: 12px; color: #bac9c0; }
+.product-demo .demo-code > span:first-child, .product-demo .demo-code > span:last-child { color: #a4e8c4; }
+.product-demo .demo-preview-footer { padding: 12px 18px; background: #26372b; font-size: 13px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.product-demo .demo-secondary-project { display: flex; justify-content: space-between; padding: 16px 0; font-size: 12px; color: #b8c8bf; border-bottom: 1px solid #ffffff12; }
+.product-demo .demo-selection-note { display: flex; gap: 8px; color: #a4e8c4; font-size: 11px; margin-top: 14px; opacity: 0; transform: translateY(6px); transition: opacity .6s, transform .6s; }
+.product-demo .demo-selection-note[data-on] { opacity: 1; transform: none; }
+.product-demo .demo-mail-body { padding: 20px; }
+.product-demo .demo-mail-heading { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 14px; font-size: 13px; }
+.product-demo .demo-summary { padding: 16px; margin-top: 14px; background: #26342b; border-radius: 8px; }
+.product-demo .demo-summary p { font-size: 13px; line-height: 1.65; margin-top: 8px; }
+.product-demo .demo-outbox { display: flex; align-items: center; gap: 12px; border-top: 1px solid #ffffff1f; padding-top: 16px; margin-top: 16px; opacity: 0; transform: translateY(10px); transition: opacity .6s, transform .6s; }
+.product-demo .demo-outbox[data-on] { opacity: 1; transform: none; }
+.product-demo .demo-outbox > div { flex: 1; }
+.product-demo .demo-outbox strong { font-size: 13px; color: #a4e8c4; }
+.product-demo .demo-outbox p { font-size: 12px; line-height: 1.5; margin-top: 4px; }
+.product-demo figcaption { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid #ffffff1c; }
+.product-demo figcaption p { color: #b9c6be; font-size: 12px; margin-top: 5px; line-height: 1.6; }
+.product-demo .demo-disclosure { font-size: 9px; letter-spacing: .12em; color: #a4e8c4; }
+.product-demo .demo-replay { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 12px; flex-shrink: 0; border: 1px solid #ffffff20; border-radius: 8px; font-size: 12px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-window { top: 12px; left: 12px; width: 334px; min-height: 450px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-portfolio-nav { padding: 14px; font-size: 12px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-portfolio-nav > div { gap: 6px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-portfolio-body { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-display { font-size: 28px; margin-top: 8px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-display br { display: none; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-intro > p { margin-top: 8px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-code { padding: 16px; gap: 6px; font-size: 11px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-preview-footer { font-size: 11px; padding: 12px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-selection-note { font-size: 10px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-mail-body { padding: 16px; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-mail-heading { font-size: 12px; }
+@media (prefers-reduced-motion: reduce) { .product-demo *, .product-demo *::before, .product-demo *::after { animation: none !important; transition: none !important; } }
+.product-demo .product-scene .ss-stage { color: #edf5ef; --ss-canvas: #19221d; }
+.demo-slot { scroll-margin-top: 95px; }
+.product-demo .ss-stage { overflow: hidden; }
+.product-demo .demo-project-preview, .product-demo .demo-selection-note { will-change: transform; }
+.product-demo .demo-preview-footer { padding: 18px 24px; min-height: 54px; }
+.product-demo .demo-preview-footer svg { flex-shrink: 0; }
+.product-demo .product-scene .ss-stage[data-layout=compact] .demo-preview-footer { padding: 16px; }
+.product-demo .demo-controls { display: flex; gap: 6px; }
+.product-demo .demo-delivered { opacity: 0; transition: opacity .5s; }
+.product-demo .demo-delivered[data-on] { opacity: 1; }
+.product-demo .demo-outbox, .product-demo .demo-window { will-change: transform; }
+.product-demo .demo-outbox { min-height: 72px; }
+.product-demo .product-scene--mail .demo-window { min-height: 380px; }
+.product-demo .demo-summary-copy { display: grid; }
+.product-demo .demo-summary-copy > p { grid-area: 1 / 1; opacity: 0; transition: opacity .5s; }
+.product-demo .demo-summary-copy > p[data-on] { opacity: 1; }
+.product-demo .product-scene--mail .ss-stage[data-layout=compact] .demo-mail-body { padding: 12px; }
+.product-demo .product-scene--mail .ss-stage[data-layout=compact] .demo-mail-heading { margin-bottom: 8px; }
+.product-demo .product-scene--mail .ss-stage[data-layout=compact] .demo-summary { padding: 12px; margin-top: 8px; }
+.product-demo .product-scene--mail .ss-stage[data-layout=compact] .demo-summary p { font-size: 12px; line-height: 1.5; margin-top: 6px; }
+.product-demo .product-scene--mail .ss-stage[data-layout=compact] .demo-outbox { min-height: 54px; margin-top: 12px; padding-top: 12px; }
+.product-demo .demo-portfolio-body { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+.product-demo .demo-intro, .product-demo .demo-workspace { min-width: 0; }
+.product-demo .product-scene--portfolio .ss-stage[data-layout=compact] .demo-intro { display: none; }
+.product-demo .product-scene--portfolio .ss-stage[data-layout=compact] .demo-portfolio-body { grid-template-columns: minmax(0, 1fr); padding: 16px; gap: 0; }
+.product-demo .product-scene--portfolio .ss-stage[data-layout=compact] .demo-code { padding: 12px; gap: 4px; line-height: 16px; }
+.product-demo .product-scene--portfolio .ss-stage[data-layout=compact] .demo-preview-footer { padding: 12px; min-height: 40px; white-space: nowrap; }
+/* Reserve artwork geometry before the lazy scene measures itself. */
+.product-demo .demo-artwork { height: min(50cqw, 500px); }
+.product-demo--mail .demo-artwork { height: min(78.572cqw, 440px); }
+.product-demo figcaption { height: 112px; }
+@container (max-width: 759px) {
+  .product-demo--portfolio .demo-artwork { height: min(89.386cqw, 320px); }
+}
+@container (max-width: 499px) {
+  .product-demo--mail .demo-artwork { height: min(111.732cqw, 400px); }
+}
+
+/* Keep the payoff inside the compact scene rather than clipping its last line. */
+.product-demo .product-scene--portfolio .ss-stage[data-layout=compact] .demo-selection-note { margin-top: 6px; }

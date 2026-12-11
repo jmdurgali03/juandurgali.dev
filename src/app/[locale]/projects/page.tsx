@@ -71,6 +71,7 @@ export default function ProjectsPage() {
                   </div>
 
                   <div className="mt-8">
+                    {(idx === 0 || project.title === "Mail Assistant") && <Link className="text-link mb-5 min-h-11" href={`/${language}/projects/${idx === 0 ? "portfolio" : "mail-assistant"}`}>{language === "es" ? "Explorar caso de estudio" : "Explore case study"}<ExternalLink size={16} /></Link>}
                     <div className="mb-6 flex flex-wrap items-center gap-2">
                       {project.techIcons?.map((techName: string) => (
                         <div
